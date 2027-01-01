@@ -27,12 +27,6 @@ Tenho interesse em desenvolvimento de software, sistemas computacionais e tecnol
 - SQL and Database Management
 - Spring Boot and REST APIs
 
-### 📊 GitHub Overview
-
-**Most Used Languages**
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=JVitorSAndrade&layout=compact&theme=dark&hide_border=true&langs_count=8)
-
 **Public Repositories**
 
 [![Public Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FJVitorSAndrade&query=%24.public_repos&label=Public%20Repositories&color=181717&logo=github&style=flat)](https://github.com/JVitorSAndrade?tab=repositories)
