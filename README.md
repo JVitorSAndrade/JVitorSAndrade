@@ -8,7 +8,7 @@ Tenho interesse em desenvolvimento de software, sistemas computacionais e tecnol
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![VHDL](https://img.shields.io/badge/VHDL-6A5ACD?style=flat)
 
@@ -29,4 +29,4 @@ Tenho interesse em desenvolvimento de software, sistemas computacionais e tecnol
 
 **Public Repositories**
 
-[![Public Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FJVitorSAndrade&query=%24.public_repos&label=Public%20Repositories&color=181717&logo=github&style=flat)](https://github.com/JVitorSAndrade?tab=repositories)
+[![Repositórios públicos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FJVitorSAndrade&query=%24.public_repos&label=Reposit%C3%B3rios%20p%C3%BAblicos&labelColor=21262d&color=238636&logo=github&logoColor=white&style=flat)](https://github.com/JVitorSAndrade?tab=repositories)
