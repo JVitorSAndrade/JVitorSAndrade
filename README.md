@@ -6,7 +6,7 @@ Tenho interesse em desenvolvimento de software, sistemas computacionais e tecnol
 
 ### 💻 Languages & Technologies
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -31,7 +31,7 @@ Tenho interesse em desenvolvimento de software, sistemas computacionais e tecnol
 
 **Most Used Languages**
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JVitorSAndrade&layout=compact&theme=dark&hide_border=true&langs_count=8)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=JVitorSAndrade&layout=compact&theme=dark&hide_border=true&langs_count=8)
 
 **Public Repositories**
 
