@@ -34,4 +34,4 @@ Possui interesse em desenvolvimento de software, sistemas computacionais e tecno
 
 **Public Repositories**
 
-[![Public Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FJVitorSAndrade&query=%24.public_repos&label=Public%20Repositories&color=181717&logo=github&style=flat)](https://github.com/JVitorSAndrade?tab=repositories)
+[![Public Repositories](https://img.shields.io/badge/Public%20Repositories-9-181717?logo=github&style=flat)](https://github.com/JVitorSAndrade?tab=repositories)
