@@ -29,4 +29,4 @@ Tenho interesse em desenvolvimento de software, sistemas computacionais e tecnol
 
 **Public Repositories**
 
-[![Repositórios públicos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FJVitorSAndrade&query=%24.public_repos&label=Reposit%C3%B3rios%20p%C3%BAblicos&labelColor=21262d&color=238636&logo=github&logoColor=white&style=flat)](https://github.com/JVitorSAndrade?tab=repositories)
+[![Public Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FJVitorSAndrade&query=%24.public_repos&label=Public%20Repositories&color=181717&logo=github&style=flat)](https://github.com/JVitorSAndrade?tab=repositories)
