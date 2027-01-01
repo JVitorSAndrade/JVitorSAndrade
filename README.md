@@ -2,7 +2,7 @@
 
 🎓 Graduando em Ciência da Computação com ênfase em Tecnologia da Computação pela Universidade Federal do Rio Grande do Norte (UFRN).
 
-Tenho interesse em desenvolvimento de software, sistemas computacionais e tecnologia. Atualmente, estou aprofundando meus conhecimentos em Java e desenvolvimento Backend, buscando evoluir constantemente por meio de estudos e projetos práticos.
+Possui interesse em desenvolvimento de software, sistemas computacionais e tecnologia. Atualmente, está aprofundando seus conhecimentos em Java e desenvolvimento Backend, buscando evoluir constantemente por meio de estudos e projetos práticos.
 
 ### 💻 Languages & Technologies
 
